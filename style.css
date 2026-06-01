@@ -1,0 +1,106 @@
+/* Configuração Geral de Fundo */
+body {
+  background-color: #06140b; /* Fundo verde palmeiras ultra escuro */
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Container Bento Grid */
+.bento-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(140px, auto);
+  gap: 16px;
+  max-width: 900px;
+  width: 95%;
+  padding: 20px;
+}
+
+/* Estilo base dos blocos com o gradiente bem aparente */
+.bento-item {
+  background: linear-gradient(135deg, #006437 0%, #004d2a 50%, #ffcc00 100%);
+  border: 2px solid #ffcc00;
+  border-radius: 20px;
+  padding: 24px;
+  color: #ffffff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bento-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(255, 204, 0, 0.3);
+}
+
+/* Tamanhos dos blocos */
+.item-grande {
+  grid-column: span 3;
+  text-align: center;
+}
+
+.item-medio-2x {
+  grid-column: span 2;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.item-medio-1x {
+  grid-column: span 1;
+}
+
+/* Estilização do Input e Botão dentro do Grid */
+.acao-jogo {
+  gap: 12px; /* Espaço entre o input e o botão */
+  align-items: center;
+}
+
+#palpite {
+  width: 80%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #004d2a;
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#palpite:focus {
+  outline: none;
+  border-color: #ffcc00;
+}
+
+.acao-jogo button {
+  width: 85%;
+  background-color: #ffcc00;
+  color: #004d2a;
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+.acao-jogo button:hover {
+  background-color: #ffffff;
+  color: #006437;
+}
+
+/* Ajuste básico para celulares */
+@media (max-width: 768px) {
+  .bento-container {
+    grid-template-columns: 1fr;
+  }
+  .item-grande, .item-medio-2x, .item-medio-1x {
+    grid-column: span 1;
+  }
+}
