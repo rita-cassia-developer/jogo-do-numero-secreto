@@ -3,7 +3,7 @@
 Este é um projeto que desenvolvi para provar meu aprendizado em **lógica de programação** e aulas de **JavaScript Moderno**. 
 
 
-**Veja o projeto:** []
+**Veja o projeto, espero de verdade que goste pois criei com muita dedicação:** [https://rita-cassia-developer.github.io/jogo-do-numero-secreto/]
 
 ---
 
