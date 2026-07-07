@@ -19,12 +19,14 @@ function resultadoJogo() {
     if (numSec === palpite) {
         acerto.play();
         resultado.innerText = `Acertou! Você usou ${tentativa} tentativa(s)!`;
-        document.getElementById("imagem").src = "https://www.criarmeme.com.br/meme/meme-55704-Acerto---Miseravi.jpg";
-
+        document.getElementById("imagem").src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCiPUOCxlPBwGPUkSsaRJZKkYZ1PiLioF0Rmr_Qqy7stH0rja-FED0-nQA&s=10";
+        reiniciarJogo();
     } else if (tentativa >= limiteTentativas) {
         gameOver.play();
         resultado.innerText = "Game Over! Suas tentativas acabaram.";
-        
+        document.getElementById("imagem").src = "https://images.pexels.com/photos/15246405/pexels-photo-15246405.jpeg";
+        reiniciarJogo();
+
 
     } else if (palpite < numSec) {
         erro.play();
@@ -35,7 +37,12 @@ function resultadoJogo() {
         resultado.innerText = `Errou! O número secreto é menor que ${palpite} !`;
         document.getElementById("imagem").src = "https://i1.sndcdn.com/artworks-000133255147-3vc43e-t1080x1080.jpg";
     }
+}
 
-
+function reiniciarJogo() {
+    tentativa = 0;
+    numSec = Math.floor(Math.random() * 10) + 1;
+    document.getElementById("palpite").value = "";
+    console.log("Novo número secreto: " + numSec);
 }
 

@@ -1,15 +1,26 @@
-/* Configuração Geral de Fundo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  background-color: #06140b; /* Fundo verde palmeiras ultra escuro */
+  background-color: #06140b;
   font-family: 'Segoe UI', Roboto, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  margin: 0;
 }
 
-/* Container Bento Grid */
+img {
+  width: 100% !important;
+  max-width: 80% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+
+
 .bento-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -20,7 +31,6 @@ body {
   padding: 20px;
 }
 
-/* Estilo base dos blocos com o gradiente bem aparente */
 .bento-item {
   background: linear-gradient(135deg, #006437 0%, #004d2a 50%, #ffcc00 100%);
   border: 2px solid #ffcc00;
@@ -39,7 +49,6 @@ body {
   box-shadow: 0 12px 24px rgba(255, 204, 0, 0.3);
 }
 
-/* Tamanhos dos blocos */
 .item-grande {
   grid-column: span 3;
   text-align: center;
@@ -55,9 +64,9 @@ body {
   grid-column: span 1;
 }
 
-/* Estilização do Input e Botão dentro do Grid */
+
 .acao-jogo {
-  gap: 12px; /* Espaço entre o input e o botão */
+  gap: 12px;
   align-items: center;
 }
 
@@ -95,12 +104,14 @@ body {
   color: #006437;
 }
 
-/* Ajuste básico para celulares */
 @media (max-width: 768px) {
   .bento-container {
     grid-template-columns: 1fr;
   }
-  .item-grande, .item-medio-2x, .item-medio-1x {
+
+  .item-grande,
+  .item-medio-2x,
+  .item-medio-1x {
     grid-column: span 1;
   }
 }
