@@ -24,6 +24,7 @@ function resultadoJogo() {
     } else if (tentativa >= limiteTentativas) {
         gameOver.play();
         resultado.innerText = "Game Over! Suas tentativas acabaram.";
+        
 
     } else if (palpite < numSec) {
         erro.play();
@@ -32,6 +33,7 @@ function resultadoJogo() {
     } else {
         erro.play();
         resultado.innerText = `Errou! O número secreto é menor que ${palpite} !`;
+        document.getElementById("imagem").src = "https://i1.sndcdn.com/artworks-000133255147-3vc43e-t1080x1080.jpg";
     }
 
 
